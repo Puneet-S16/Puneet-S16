@@ -1,13 +1,14 @@
-<div align="center"> <img src="./banner.svg" alt="Puneet Singh - Retro CRT Terminal Banner" width="100%" />
+<div align="center">
+  <img src="./banner.svg" alt="Puneet Singh - Retro CRT Terminal Banner" width="100%" />
 
-<br /><br />
+  <br /><br />
 
   <a href="https://puneetsinghportfolio.vercel.app"><img src="./assets/btn-portfolio.svg" height="36" alt="Portfolio - Live Signal" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:spuneet16j@gmail.com"><img src="./assets/btn-email.svg" height="36" alt="Email - Transmit" /></a>&nbsp;&nbsp;&nbsp;<a href="https://linkedin.com/in/puneet-singh-b0088a335"><img src="./assets/btn-linkedin.svg" height="36" alt="LinkedIn - Connect" /></a>
 </div>
 
 <br />
 
-01 // FEATURED_PROJECTS <sub><i>(click any card to inspect repo)</i></sub>
+## `01 // FEATURED_PROJECTS` <sub><i>(click any card to inspect repo)</i></sub>
 
 <div align="center">
   <a href="https://github.com/Puneet-S16/Conversational-Recommender-System"><img src="./assets/card-crs.svg" width="48%" alt="Conversational Recommender System" /></a>&nbsp;&nbsp;<a href="https://github.com/Puneet-S16/RescueBite"><img src="./assets/card-rescuebite.svg" width="48%" alt="RescueBite" /></a>
@@ -19,7 +20,7 @@
 
 <br />
 
-02 // ACHIEVEMENTS
+## `02 // ACHIEVEMENTS`
 
 <div align="center">
   <a href="https://puneetsinghportfolio.vercel.app"><img src="./assets/card-scaler.svg" width="98%" alt="Domain Winner - National Level Scaler Hackathon 2025" /></a>
@@ -27,15 +28,14 @@
 
 <br />
 
-<details> <summary><b><code>[+] &gt; ./verify_achievements.sh --log</code></b></summary> <br />
-
-[2025] Domain Winner — National Level Scaler Hackathon 2025
-
+<details>
+  <summary><b><code>[+] &gt; ./verify_achievements.sh --log</code></b></summary>
+  <pre><code>[2025] Domain Winner — National Level Scaler Hackathon 2025</code></pre>
 </details>
 
 <br />
 
-03 // LIVE_TELEMETRY
+## `03 // LIVE_TELEMETRY`
 
 <details open>
   <summary><b><code>[-] &gt; ./telemetry.sh --github-stats --streak --activity</code></b></summary>
@@ -57,17 +57,16 @@
 
 <br />
 
-04 // SYSTEM_CONSOLE
+## `04 // SYSTEM_CONSOLE`
 
-<details> <summary><b><code>[+] &gt; cat person.info</code></b></summary> <br />
-
-name        : Puneet Singh
+<details>
+  <summary><b><code>[+] &gt; cat person.info</code></b></summary>
+  <pre><code>name        : Puneet Singh
 role        : Computer Science Student (PESCE, Mandya)
 focus       : DSA • Backend • Full-Stack Development
 learning    : Java • FastAPI • System Design
 philosophy  : Minimal words. Maximum work.
-mindset     : Discipline creates leverage
-
+mindset     : Discipline creates leverage</code></pre>
 </details>
 
 <details open>
@@ -93,4 +92,6 @@ mindset     : Discipline creates leverage
 
 <br />
 
-<div align="center"> <img src="./assets/footer.svg" alt="Under construction for greatness" width="100%" /> </div>
+<div align="center">
+  <img src="./assets/footer.svg" alt="Under construction for greatness" width="100%" />
+</div>
