@@ -1,67 +1,61 @@
-<h1 align="center">Puneet Singh</h1>
+<div align="center"> <img src="./banner.svg" alt="Puneet Singh - Retro CRT Terminal Banner" width="100%" />
 
-<p align="center">
-  <b>Minimal words. Maximum work.</b>
-</p>
+<br /><br />
 
-<p align="center">
-  <code>AI/ML ENTHUSIAST</code> • <code>FULL-STACK DEVELOPER</code>
-</p>
-
-<p align="center">
-  <img src="https://camo.githubusercontent.com/f36a559e00d8a6a5b2fb14708bd203a6cd6c4b46d8a9e1ca3999c0cab658d45f/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f76322f726573697a653a6669743a313430302f666f726d61743a776562702f312a304e3843564b6978374f4766424473676839447a72512e676966" width="700"/>
-</p>
+<a href="https://www.google.com/search?q=https://puneetsinghportfolio.vercel.app"> <img src="https://img.shields.io/badge/PORTFOLIO-LIVE-22C55E?style=for-the-badge&labelColor=060C08&logo=vercel&logoColor=4ADE80" alt="Live Portfolio" /> </a> <img src="https://img.shields.io/badge/SCALER_HACKATHON_2025-DOMAIN_WINNER-4ADE80?style=for-the-badge&labelColor=060C08" alt="Scaler Hackathon 2025 Domain Winner" /> <img src="https://img.shields.io/github/followers/Puneet-S16?style=for-the-badge&label=FOLLOWERS&color=22C55E&labelColor=060C08" alt="GitHub Followers" /> </div>
 
 ---
 
-## person.info
+## `01 // PROOF_OF_WORK`
+
+| Project | Stack | Focus |
+| :--- | :--- | :--- |
+| **[OrbitGuard](https://github.com/Puneet-S16/OrbitGuard)** | `Python` `FastAPI` `React` `Vite` `CesiumJS` `Skyfield` | Real-time 3D orbital tracking & aerospace visualization |
+| **[RescueBite](https://github.com/Puneet-S16/RescueBite)** | `Python` `FastAPI` `React` `Vite` `Leaflet` | Geo-enabled food rescue & redistribution platform |
+| [AIStudio](https://www.google.com/search?q=https://github.com/Puneet-S16/AIStudio) | `Python` `FastAPI` `LangGraph` `LangChain` `WebSockets` `Groq` `Playwright` | Agentic AI orchestration & real-time streaming workflows |
+| **[Conversational-Recommender-System](https://github.com/Puneet-S16/Conversational-Recommender-System)** | `Python` `FastAPI` `LangChain` `Ollama` `FAISS` `XGBoost` `Streamlit` | Hybrid vector-search + ML conversational recommendation engine |
+| [ALTITUDE](https://www.google.com/search?q=https://github.com/Puneet-S16/ALTITUDE) | `React 19` `TypeScript` `Three.js` `GSAP` `Lenis` `Tailwind CSS` | Interactive 3D web experience & kinetic scroll engineering |
+
+---
+
+## `02 // LIVE_TELEMETRY`
+
+<div align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=Puneet-S16&show_icons=true&bg_color=060C08&title_color=4ADE80&icon_color=22C55E&text_color=86EFAC&border_color=1B4D2B&rank_icon=github" alt="Puneet-S16 GitHub Stats" /> <img height="165" src="https://streak-stats.demolab.com?user=Puneet-S16&background=060C08&border=1B4D2B&stroke=1B4D2B&ring=4ADE80&fire=22C55E&currStreakNum=4ADE80&sideNums=86EFAC&currStreakLabel=4ADE80&sideLabels=86EFAC&dates=22C55E" alt="Puneet-S16 GitHub Streak" /> </div>
+
+<br />
+
+<div align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Puneet-S16&layout=compact&bg_color=060C08&title_color=4ADE80&text_color=86EFAC&border_color=1B4D2B" alt="Top Languages" /> <!-- Uncomment below to display live LeetCode proof --> <!-- <img height="165" src="https://leetcard.jacoblin.cool/Puneet1569?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats" /> --> </div>
+
+<br />
+
+<div align="center"> <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Puneet-S16&bg_color=060C08&color=86EFAC&line=22C55E&point=4ADE80&area=true&area_color=166534&border_color=1B4D2B&custom_title=COMMIT_ACTIVITY_LOG" alt="Commit Activity Graph" /> </div>
+
+---
+
+## `03 // PERSON.INFO`
 
 ```yaml
 name        : Puneet Singh
-role        : Computer Science Student
+role        : Computer Science Student (PESCE, Mandya)
 focus       : DSA • Backend • Full-Stack Development
 learning    : Java • FastAPI • System Design
+recognition : Domain Winner — National Level Scaler Hackathon 2025
 philosophy  : Minimal words. Maximum work.
 mindset     : Discipline creates leverage
 ```
 
 ---
 
-## Tech
+## `04 // TECH_STACK`
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <br/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-</p>
+<div align="center"> <img src="https://img.shields.io/badge/C-060C08?style=for-the-badge&logo=c&logoColor=4ADE80" alt="C" /> <img src="https://img.shields.io/badge/C++-060C08?style=for-the-badge&logo=cplusplus&logoColor=4ADE80" alt="C++" /> <img src="https://img.shields.io/badge/Java-060C08?style=for-the-badge&logo=openjdk&logoColor=4ADE80" alt="Java" /> <img src="https://img.shields.io/badge/Python-060C08?style=for-the-badge&logo=python&logoColor=4ADE80" alt="Python" /> <img src="https://img.shields.io/badge/JavaScript-060C08?style=for-the-badge&logo=javascript&logoColor=4ADE80" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-060C08?style=for-the-badge&logo=typescript&logoColor=4ADE80" alt="TypeScript" /> <br /> <img src="https://img.shields.io/badge/HTML5-060C08?style=for-the-badge&logo=html5&logoColor=4ADE80" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-060C08?style=for-the-badge&logo=css3&logoColor=4ADE80" alt="CSS3" /> <img src="https://img.shields.io/badge/FastAPI-060C08?style=for-the-badge&logo=fastapi&logoColor=4ADE80" alt="FastAPI" /> <img src="https://img.shields.io/badge/SQLite-060C08?style=for-the-badge&logo=sqlite&logoColor=4ADE80" alt="SQLite" /> <img src="https://img.shields.io/badge/Git-060C08?style=for-the-badge&logo=git&logoColor=4ADE80" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-060C08?style=for-the-badge&logo=github&logoColor=4ADE80" alt="GitHub" /> <img src="https://img.shields.io/badge/VS_Code-060C08?style=for-the-badge&logo=visualstudiocode&logoColor=4ADE80" alt="VS Code" /> </div>
 
 ---
 
-## Connect
+## `05 // CONNECT`
 
-<p align="center">
-  <a href="mailto:spuneet16j@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-
-  <a href="https://linkedin.com/in/puneet-singh-b0088a335">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+<div align="center"> <a href="https://www.google.com/search?q=https://puneetsinghportfolio.vercel.app"> <img src="https://img.shields.io/badge/Portfolio-22C55E?style=for-the-badge&logo=vercel&logoColor=060C08" alt="Portfolio" /> </a> <a href="mailto:spuneet16j@gmail.com"> <img src="https://img.shields.io/badge/Email-060C08?style=for-the-badge&logo=gmail&logoColor=4ADE80" alt="Email" /> </a> <a href="https://linkedin.com/in/puneet-singh-b0088a335"> <img src="https://img.shields.io/badge/LinkedIn-060C08?style=for-the-badge&logo=linkedin&logoColor=4ADE80" alt="LinkedIn" /> </a> </div>
 
 ---
 
-<p align="center">
-  <i><b>Under construction for greatness.</b></i>
-</p>
+<p align="center"> <sub><code>&gt; Under construction for greatness.</code></sub> </p>
