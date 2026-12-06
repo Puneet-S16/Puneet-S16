@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 72" width="1000" height="72" role="img" aria-label="Under construction for greatness">
+  <defs>
+    <filter id="fg" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="fscan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1.4" fill="#000" opacity="0.4"/>
+    </pattern>
+  </defs>
+  <style>
+    .m { font-family: 'SFMono-Regular','JetBrains Mono','Consolas',monospace; }
+    @keyframes wave { from { stroke-dashoffset: 160; } to { stroke-dashoffset: 0; } }
+    @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    .wv { stroke-dasharray: 28 12; animation: wave 3.2s linear infinite; }
+    .cur { animation: blink 1s steps(1) infinite; }
+  </style>
+  <rect x="2" y="2" width="996" height="68" rx="10" fill="#060C08" stroke="#1B4D2B" stroke-width="1.2"/>
+  <path d="M 24 36 L 230 36 L 246 18 L 260 54 L 274 26 L 286 36 L 714 36 L 728 24 L 742 52 L 756 18 L 770 36 L 976 36" fill="none" stroke="#166534" stroke-width="1.2"/>
+  <path d="M 24 36 L 230 36 L 246 18 L 260 54 L 274 26 L 286 36 L 714 36 L 728 24 L 742 52 L 756 18 L 770 36 L 976 36" fill="none" stroke="#4ADE80" stroke-width="1.6" class="wv" filter="url(#fg)"/>
+  <rect x="310" y="18" width="380" height="36" rx="6" fill="#060C08" stroke="#1E5631" stroke-width="1"/>
+  <text x="500" y="40" text-anchor="middle" class="m" font-size="12.5" fill="#4ADE80" letter-spacing="2" filter="url(#fg)">
+    &gt; UNDER CONSTRUCTION FOR GREATNESS<tspan class="cur">_</tspan>
+  </text>
+  <rect x="2" y="2" width="996" height="68" rx="10" fill="url(#fscan)"/>
+</svg>
